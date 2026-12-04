@@ -39,7 +39,7 @@
     "@babel/preset-env": "7.23.9",
     "@babel/preset-react": "7.23.3",
     "@babel/preset-typescript": "7.23.3",
-    "@pmmmwh/react-refresh-webpack-plugin": "0.5.11",
+    "@pmmmwh/react-refresh-webpack-plugin": "0.5.17",
     "@prerenderer/prerenderer": "1.2.4",
     "@prerenderer/renderer-jsdom": "1.1.8",
     "@svgr/webpack": "8.1.0",
@@ -75,7 +75,7 @@
     "webpack": "5.90.2",
     "webpack-bundle-analyzer": "4.10.1",
     "webpack-cli": "5.1.4",
-    "webpack-dev-server": "4.15.1",
+    "webpack-dev-server": "6.1.0",
     "webpack-pwa-manifest": "4.3.0",
     "workbox-webpack-plugin": "7.0.0"
   },
